@@ -1,34 +1,83 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Md. Mahfujur Rahman — CSE graduate, researcher and aspiring Lecturer in AI and Machine Learning." />
+  <meta name="description"
+    content="Portfolio of Md. Mahfujur Rahman — CSE graduate, researcher and aspiring Lecturer in AI and Machine Learning." />
   <title>Md. Mahfujur Rahman — Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
   <!-- ═══════════ SVG ICON SPRITE ═══════════ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
-      <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-      <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
-      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
-      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
-      <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
-      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-      <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/></symbol>
-      <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
-      <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2" />
+        <path d="m22 7-10 6L2 7" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z" />
+        <circle cx="12" cy="10" r="3" />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z" />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M5 12h14M13 5l7 7-7 7" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+      </symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5" />
+      </symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="7" width="20" height="14" rx="2" />
+        <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 6 9 17l-5-5" />
+      </symbol>
+      <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="m18 15-6-6-6 6" />
+      </symbol>
     </defs>
   </svg>
 
@@ -55,11 +104,17 @@
 
       <div class="nav-actions">
         <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
-          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
-          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+          <svg class="icon icon-moon">
+            <use href="#i-moon" />
+          </svg>
+          <svg class="icon icon-sun">
+            <use href="#i-sun" />
+          </svg>
         </button>
         <a href="./Mahfujur_Rahman_CV.pdf" download class="btn btn-sm btn-primary nav-cv">
-          <svg class="icon"><use href="#i-download"/></svg> CV
+          <svg class="icon">
+            <use href="#i-download" />
+          </svg> CV
         </a>
         <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -79,19 +134,32 @@
           <h1><span class="grad">Md. Mahfujur Rahman</span></h1>
           <p class="typed-line"><span id="typedText"></span><span class="cursor">|</span></p>
           <p class="lead">
-            CSE Graduate · Researcher · Aspiring Lecturer passionate about AI, Machine Learning, and building the next generation of computer scientists.
+            CSE Graduate · Researcher · Aspiring Lecturer passionate about AI, Machine Learning, and building the next
+            generation of computer scientists.
           </p>
 
           <div class="hero-btns">
-            <a href="#contact" class="btn btn-primary">Get In Touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#contact" class="btn btn-primary">Get In Touch <svg class="icon">
+                <use href="#i-arrow" />
+              </svg></a>
             <a href="#research" class="btn btn-ghost">View Research</a>
           </div>
 
           <div class="hero-social">
-            <a href="https://github.com/Mahfuj-976" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
-            <a href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
-            <a href="mailto:mahfujurrahman976@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
-            <span class="loc"><svg class="icon"><use href="#i-pin"/></svg> Mirpur 10, Dhaka</span>
+            <a href="https://github.com/Mahfuj-976" target="_blank" rel="noopener" aria-label="GitHub"><svg
+                class="icon">
+                <use href="#i-github" />
+              </svg></a>
+            <a href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" rel="noopener"
+              aria-label="LinkedIn"><svg class="icon">
+                <use href="#i-linkedin" />
+              </svg></a>
+            <a href="mailto:mahfujurrahman976@gmail.com" aria-label="Email"><svg class="icon">
+                <use href="#i-mail" />
+              </svg></a>
+            <span class="loc"><svg class="icon">
+                <use href="#i-pin" />
+              </svg> Mirpur 10, Dhaka</span>
           </div>
         </div>
 
@@ -101,8 +169,16 @@
             <span class="photo-fallback">MR</span>
 
           </div>
-          <div class="float-chip chip-1"><svg class="icon"><use href="#i-cap"/></svg><div><b style="color: rgb(81, 96, 105);">3.82</b><small>CGPA / 4.00</small></div></div>
-          <div class="float-chip chip-2"><svg class="icon"><use href="#i-briefcase"/></svg><div><b style="color: rgb(81, 96, 105);">Teaching Asst.</b><small>DIU · 2025</small></div></div>
+          <div class="float-chip chip-1"><svg class="icon">
+              <use href="#i-cap" />
+            </svg>
+            <div><b style="color: rgb(81, 96, 105);">3.82</b><small>CGPA / 4.00</small></div>
+          </div>
+          <div class="float-chip chip-2"><svg class="icon">
+              <use href="#i-briefcase" />
+            </svg>
+            <div><b style="color: rgb(81, 96, 105);">Teaching Asst.</b><small>DIU · 2025</small></div>
+          </div>
         </div>
       </div>
     </section>
@@ -110,10 +186,22 @@
     <!-- ═══════════ STATS STRIP ═══════════ -->
     <section class="stats">
       <div class="container stats-grid reveal">
-        <div class="stat"><div class="stat-num" data-count="3.82" data-decimals="2">3.82</div><div class="stat-label">B.Sc. CGPA</div></div>
-        <div class="stat"><div class="stat-num" data-count="5" data-decimals="2">5.00</div><div class="stat-label">HSC GPA</div></div>
-        <div class="stat"><div class="stat-num" data-count="5" data-decimals="2">5.00</div><div class="stat-label">SSC GPA</div></div>
-        <div class="stat"><div class="stat-num" data-count="4" data-decimals="0" data-suffix="+">4+</div><div class="stat-label">Projects</div></div>
+        <div class="stat">
+          <div class="stat-num" data-count="3.82" data-decimals="2">3.82</div>
+          <div class="stat-label">B.Sc. CGPA</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="5" data-decimals="2">5.00</div>
+          <div class="stat-label">HSC GPA</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="5" data-decimals="2">5.00</div>
+          <div class="stat-label">SSC GPA</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num" data-count="4" data-decimals="0" data-suffix="+">4+</div>
+          <div class="stat-label">Projects</div>
+        </div>
       </div>
     </section>
 
@@ -128,24 +216,45 @@
         <div class="about-grid">
           <div class="about-text reveal">
             <p>
-              I am a Computer Science and Engineering graduate from Daffodil International University with a CGPA of <strong>3.82 / 4.00</strong>, with a strong foundation in programming, algorithms, machine learning, and data systems.
+              I am a Computer Science and Engineering graduate from Daffodil International University with a CGPA of
+              <strong>3.82 / 4.00</strong>, with a strong foundation in programming, algorithms, machine learning, and
+              data systems.
             </p>
             <p>
-              I aspire to pursue an academic career as a Lecturer — contributing to quality undergraduate education, fostering students' technical and analytical abilities, and engaging in research in Artificial Intelligence, Machine Learning, and socially impactful technologies.
+              I aspire to pursue an academic career as a Lecturer — contributing to quality undergraduate education,
+              fostering students' technical and analytical abilities, and engaging in research in Artificial
+              Intelligence, Machine Learning, and socially impactful technologies.
             </p>
           </div>
 
           <ul class="detail-card reveal">
-            <li><svg class="icon"><use href="#i-cap"/></svg><div><small>Institution</small><span>Daffodil International University</span></div></li>
-            <li><svg class="icon"><use href="#i-pin"/></svg><div><small>Address</small><span>Mirpur 10, Dhaka</span></div></li>
-            <li><svg class="icon"><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:mahfujurrahman976@gmail.com">mahfujurrahman976@gmail.com</a></div></li>
-            <li><svg class="icon"><use href="#i-phone"/></svg><div><small>Phone</small><a href="tel:+8801960455527">+880 1960 455527</a></div></li>
+            <li><svg class="icon">
+                <use href="#i-cap" />
+              </svg>
+              <div><small>Institution</small><span>Daffodil International University</span></div>
+            </li>
+            <li><svg class="icon">
+                <use href="#i-pin" />
+              </svg>
+              <div><small>Address</small><span>Mirpur 10, Dhaka</span></div>
+            </li>
+            <li><svg class="icon">
+                <use href="#i-mail" />
+              </svg>
+              <div><small>Email</small><a href="mailto:mahfujurrahman976@gmail.com">mahfujurrahman976@gmail.com</a>
+              </div>
+            </li>
+            <li><svg class="icon">
+                <use href="#i-phone" />
+              </svg>
+              <div><small>Phone</small><a href="tel:+8801960455527">+880 1960 455527</a></div>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-        <!-- ═══════════ EDUCATION ═══════════ -->
+    <!-- ═══════════ EDUCATION ═══════════ -->
     <section class="section alt" id="education">
       <div class="container">
         <header class="section-head reveal">
@@ -158,7 +267,8 @@
             <span class="edu-year">2021 – 2026</span>
             <h3>B.Sc. in Computer Science and Engineering</h3>
             <p class="t-org">Daffodil International University, Dhaka</p>
-            <p>Focus on Machine Learning, AI, and Software Engineering. Completed an undergraduate thesis on AI reliance in higher education.</p>
+            <p>Focus on Machine Learning, AI, and Software Engineering. Completed an undergraduate thesis on AI reliance
+              in higher education.</p>
             <div class="gpa">CGPA <b>3.82</b> / 4.00</div>
           </article>
 
@@ -181,7 +291,7 @@
       </div>
     </section>
 
-        <!-- ═══════════ RESEARCH ═══════════ -->
+    <!-- ═══════════ RESEARCH ═══════════ -->
     <section class="section" id="research">
       <div class="container">
         <header class="section-head reveal">
@@ -194,20 +304,32 @@
             <span class="kicker">Research Paper · SSRN · 2026</span>
             <h3>Measuring the Invisible: AI-Powered Assessment of Student Mental States in the Age of Generative AI</h3>
             <p class="muted">Md Abdullah Al Kafi, Raka Moni, Md Mahfujur Rahman — January 01, 2026</p>
-            <a class="research-btn" href="https://ssrn.com/abstract=6400738" target="_blank" rel="noopener">View on SSRN <svg class="icon"></svg></a>
+            <a class="research-btn" href="https://ssrn.com/abstract=6400738" target="_blank" rel="noopener">View on SSRN
+              <svg class="icon"></svg></a>
           </article>
 
           <article class="research-card reveal">
             <span class="kicker">Undergraduate Thesis · 2024 – 2025</span>
             <h3>From AI Assistance to AI Dependence</h3>
-            <p class="subtitle">Exploring Skill Awareness, Cognitive Strain, and Emotional Outcomes of AI Use in Higher Education</p>
+            <p class="subtitle">Exploring Skill Awareness, Cognitive Strain, and Emotional Outcomes of AI Use in Higher
+              Education</p>
             <ul class="checks">
-              <li><svg class="icon"><use href="#i-check"/></svg>Investigated the cognitive and psychological impacts of AI reliance among university students.</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>Examined relationships among AI dependence, skill awareness, cognitive strain, satisfaction, and academic remorse.</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>Applied validated psychometric techniques, quantitative methods, statistical analysis, and machine learning models.</li>
+              <li><svg class="icon">
+                  <use href="#i-check" />
+                </svg>Investigated the cognitive and psychological impacts of AI reliance among university students.
+              </li>
+              <li><svg class="icon">
+                  <use href="#i-check" />
+                </svg>Examined relationships among AI dependence, skill awareness, cognitive strain, satisfaction, and
+                academic remorse.</li>
+              <li><svg class="icon">
+                  <use href="#i-check" />
+                </svg>Applied validated psychometric techniques, quantitative methods, statistical analysis, and machine
+                learning models.</li>
             </ul>
             <div class="chips">
-              <span class="chip">AI / ML</span><span class="chip">Psychometric Analysis</span><span class="chip">Higher Education</span><span class="chip">Python</span><span class="chip">Data Analysis</span>
+              <span class="chip">AI / ML</span><span class="chip">Psychometric Analysis</span><span class="chip">Higher
+                Education</span><span class="chip">Python</span><span class="chip">Data Analysis</span>
             </div>
           </article>
         </div>
@@ -225,25 +347,48 @@
         <div class="skills-grid">
           <article class="card reveal">
             <h3>Programming Languages</h3>
-            <div class="bar"><div class="bar-row"><span>Python</span><b>90%</b></div><div class="bar-track"><i data-width="90"></i></div></div>
-            <div class="bar"><div class="bar-row"><span>C / C++</span><b>85%</b></div><div class="bar-track"><i data-width="85"></i></div></div>
-            <div class="bar"><div class="bar-row"><span>Java</span><b>80%</b></div><div class="bar-track"><i data-width="80"></i></div></div>
-            <div class="bar"><div class="bar-row"><span>PHP / SQL</span><b>75%</b></div><div class="bar-track"><i data-width="75"></i></div></div>
+            <div class="bar">
+              <div class="bar-row"><span>Python</span><b>90%</b></div>
+              <div class="bar-track"><i data-width="90"></i></div>
+            </div>
+            <div class="bar">
+              <div class="bar-row"><span>C / C++</span><b>85%</b></div>
+              <div class="bar-track"><i data-width="85"></i></div>
+            </div>
+            <div class="bar">
+              <div class="bar-row"><span>Java</span><b>80%</b></div>
+              <div class="bar-track"><i data-width="80"></i></div>
+            </div>
+            <div class="bar">
+              <div class="bar-row"><span>PHP / SQL</span><b>75%</b></div>
+              <div class="bar-track"><i data-width="75"></i></div>
+            </div>
           </article>
 
           <article class="card reveal">
             <h3>Web &amp; Mobile Development</h3>
-            <div class="bar"><div class="bar-row"><span>HTML / CSS / JS</span><b>88%</b></div><div class="bar-track"><i data-width="88"></i></div></div>
-            <div class="bar"><div class="bar-row"><span>Laravel</span><b>72%</b></div><div class="bar-track"><i data-width="72"></i></div></div>
-            <div class="bar"><div class="bar-row"><span>Dart / Flutter</span><b>70%</b></div><div class="bar-track"><i data-width="70"></i></div></div>
+            <div class="bar">
+              <div class="bar-row"><span>HTML / CSS / JS</span><b>88%</b></div>
+              <div class="bar-track"><i data-width="88"></i></div>
+            </div>
+            <div class="bar">
+              <div class="bar-row"><span>Laravel</span><b>72%</b></div>
+              <div class="bar-track"><i data-width="72"></i></div>
+            </div>
+            <div class="bar">
+              <div class="bar-row"><span>Dart / Flutter</span><b>70%</b></div>
+              <div class="bar-track"><i data-width="70"></i></div>
+            </div>
             <div class="chips mt"><span class="chip">Responsive Web Design</span><span class="chip">PHP</span></div>
           </article>
 
           <article class="card reveal">
             <h3>AI &amp; Data Science</h3>
             <div class="chips">
-              <span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Data Analysis</span>
-              <span class="chip">Data Preprocessing</span><span class="chip">Random Forest</span><span class="chip">SMOTE</span>
+              <span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Data
+                Analysis</span>
+              <span class="chip">Data Preprocessing</span><span class="chip">Random Forest</span><span
+                class="chip">SMOTE</span>
               <span class="chip">Scikit-learn</span><span class="chip">PyTorch</span><span class="chip">NumPy</span>
               <span class="chip">Pandas</span><span class="chip">OpenCV</span>
             </div>
@@ -252,11 +397,13 @@
           <article class="card reveal">
             <h3>Databases</h3>
             <div class="chips">
-              <span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">RDBMS</span><span class="chip">Database Design</span>
+              <span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">RDBMS</span><span
+                class="chip">Database Design</span>
             </div>
             <h3 class="mt-lg">Networking &amp; OS</h3>
             <div class="chips">
-              <span class="chip">Computer Networks</span><span class="chip">Linux</span><span class="chip">Cisco Packet Tracer</span>
+              <span class="chip">Computer Networks</span><span class="chip">Linux</span><span class="chip">Cisco Packet
+                Tracer</span>
               <span class="chip">DHCP</span><span class="chip">VLAN</span><span class="chip">Routing</span>
             </div>
           </article>
@@ -264,8 +411,10 @@
           <article class="card card-wide reveal">
             <h3>Tools &amp; Core Concepts</h3>
             <div class="chips">
-              <span class="chip">Git &amp; GitHub</span><span class="chip">Google Colab</span><span class="chip">VS Code</span><span class="chip">XAMPP</span>
-              <span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Software Engineering</span>
+              <span class="chip">Git &amp; GitHub</span><span class="chip">Google Colab</span><span class="chip">VS
+                Code</span><span class="chip">XAMPP</span>
+              <span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Software
+                Engineering</span>
             </div>
           </article>
         </div>
@@ -286,7 +435,8 @@
             <div class="t-card">
               <h3>Teaching Assistant</h3>
               <p class="t-org">Daffodil International University</p>
-              <p>Addressed students' academic queries and assisted in university-level Computer Science classes over a period of 8 months.</p>
+              <p>Addressed students' academic queries and assisted in university-level Computer Science classes over a
+                period of 8 months.</p>
             </div>
           </article>
 
@@ -295,7 +445,9 @@
             <div class="t-card">
               <h3>Research Assistant (Undergraduate Thesis)</h3>
               <p class="t-org">Daffodil International University</p>
-              <p>Conducted undergraduate thesis research under the supervision of Abdullah Al Kafi (Lecturer, DIU). Focused on AI-related educational research, exploring the cognitive and emotional effects of AI use in higher education.</p>
+              <p>Conducted undergraduate thesis research under the supervision of Abdullah Al Kafi (Lecturer, DIU).
+                Focused on AI-related educational research, exploring the cognitive and emotional effects of AI use in
+                higher education.</p>
             </div>
           </article>
 
@@ -304,7 +456,8 @@
             <div class="t-card">
               <h3>Assistant General Secretary</h3>
               <p class="t-org">Computer Programming Club (CPC), DIU</p>
-              <p>Led club operations, organized the TakeOff and Unlock programming contests, and ran member recruitment campaigns (Summer 2025), fostering a competitive programming culture among students.</p>
+              <p>Led club operations, organized the TakeOff and Unlock programming contests, and ran member recruitment
+                campaigns (Summer 2025), fostering a competitive programming culture among students.</p>
             </div>
           </article>
         </div>
@@ -326,31 +479,44 @@
           <article class="project reveal">
             <span class="kicker">Mobile App</span>
             <h3>SmartLearn — Your Smart Academic Companion</h3>
-            <p>Designed and built a mobile application using Dart and Flutter to support students in their academic journey.</p>
-            <div class="chips"><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">Git</span></div>
-            <a class="research-btn" href="https://github.com/Mahfuj-976/SmartLearn" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <p>Designed and built a mobile application using Dart and Flutter to support students in their academic
+              journey.It has a clean and intuitive interface, providing a seamless learning experience.</p>
+            <div class="chips"><span class="chip">Dart</span><span class="chip">Flutter</span><span
+                class="chip">Git</span></div>
+            <a class="research-btn" href="https://github.com/Mahfuj-976/SmartLearn" target="_blank"
+              rel="noopener">GitHub <svg class="icon">
+                <use href="#i-arrow" />
+              </svg></a>
           </article>
 
           <article class="project reveal">
             <span class="kicker">Machine Learning</span>
             <h3>Road Traffic Accident Severity Prediction</h3>
-            <p>Developed a machine learning model to predict accident severity using data preprocessing, SMOTE for class balancing, and a Random Forest classifier.</p>
-            <div class="chips"><span class="chip">Python</span><span class="chip">Random Forest</span><span class="chip">SMOTE</span><span class="chip">Google Colab</span></div>
+            <p>Developed a machine learning model to predict accident severity using data preprocessing, SMOTE for class
+              balancing, and a Random Forest classifier.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Random Forest</span><span
+                class="chip">SMOTE</span><span class="chip">Google Colab</span></div>
           </article>
 
           <article class="project reveal">
             <span class="kicker">Networking</span>
             <h3>Campus Network Design &amp; Implementation</h3>
-            <p>Designed and simulated a campus network connecting multiple departments using routers, switches, and wireless access points.</p>
-            <div class="chips"><span class="chip">Cisco Packet Tracer</span><span class="chip">DHCP</span><span class="chip">VLAN</span><span class="chip">Routing</span></div>
+            <p>
+              Designed and simulated a campus network using Cisco Packet Tracer, connecting multiple departments through routers, switches, and wireless access points. Implemented VLANs, DHCP, and routing to ensure efficient communication and network connectivity.</p>
+            <div class="chips"><span class="chip">Cisco Packet Tracer</span><span class="chip">DHCP</span><span
+                class="chip">VLAN</span><span class="chip">Routing</span></div>
           </article>
 
           <article class="project reveal">
             <span class="kicker">Web</span>
             <h3>Personal Portfolio Website</h3>
-            <p>Developed a responsive personal portfolio to showcase academic background, skills, research, and projects — the site you are viewing now.</p>
-            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span></div>
-            <a class="research-btn" href="https://github.com/Mahfuj-976/my-research-portfolio" target="_blank" rel="noopener noreferrer">View Portfolio <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <p>Developed a responsive personal portfolio website using HTML5, CSS3, and JavaScript to showcase academic background, technical skills, and projects. </p>
+            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span
+                class="chip">JavaScript</span></div>
+            <a class="research-btn" href="https://github.com/Mahfuj-976/my-research-portfolio" target="_blank"
+              rel="noopener noreferrer">View Portfolio <svg class="icon">
+                <use href="#i-arrow" />
+              </svg></a>
           </article>
         </div>
       </div>
@@ -386,7 +552,8 @@
         </header>
 
         <ul class="act-grid reveal">
-          <li><b>Assistant General Secretary</b><span>Computer Programming Club (CPC), DIU</span><em>2023 – 2025</em></li>
+          <li><b>Assistant General Secretary</b><span>Computer Programming Club (CPC), DIU</span><em>2023 – 2025</em>
+          </li>
           <li><b>General Member</b><span>DIU Computer Programming Club (CPC)</span></li>
           <li><b>General Member</b><span>Data Science Club, DIU</span><em>2023 – 2025</em></li>
           <li><b>Organizer</b><span>TakeOff &amp; Unlock Programming Contests</span></li>
@@ -407,10 +574,27 @@
         </header>
 
         <div class="contact-grid reveal">
-          <a class="c-card" href="mailto:mahfujurrahman976@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><div><small>Email</small><span>mahfujurrahman976@gmail.com</span></div></a>
-          <a class="c-card" href="tel:+8801960455527"><svg class="icon"><use href="#i-phone"/></svg><div><small>Phone</small><span>+880 1960 455527</span></div></a>
-          <a class="c-card" href="https://github.com/Mahfuj-976" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg><div><small>GitHub</small><span>github.com/Mahfuj-976</span></div></a>
-          <a class="c-card" href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg><div><small>LinkedIn</small><span>md-mahfujur-rahman</span></div></a>
+          <a class="c-card" href="mailto:mahfujurrahman976@gmail.com"><svg class="icon">
+              <use href="#i-mail" />
+            </svg>
+            <div><small>Email</small><span>mahfujurrahman976@gmail.com</span></div>
+          </a>
+          <a class="c-card" href="tel:+8801960455527"><svg class="icon">
+              <use href="#i-phone" />
+            </svg>
+            <div><small>Phone</small><span>+880 1960 455527</span></div>
+          </a>
+          <a class="c-card" href="https://github.com/Mahfuj-976" target="_blank" rel="noopener"><svg class="icon">
+              <use href="#i-github" />
+            </svg>
+            <div><small>GitHub</small><span>github.com/Mahfuj-976</span></div>
+          </a>
+          <a class="c-card" href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank"
+            rel="noopener"><svg class="icon">
+              <use href="#i-linkedin" />
+            </svg>
+            <div><small>LinkedIn</small><span>md-mahfujur-rahman</span></div>
+          </a>
         </div>
 
         <div class="ref reveal">
@@ -418,7 +602,8 @@
           <div>
             <span class="kicker">Academic Reference</span>
             <h3>Dr. S. M. Aminul Haque</h3>
-            <p>Associate Head, Department of Computer Science &amp; Engineering<br />Daffodil International University, Ashulia, Dhaka</p>
+            <p>Associate Head, Department of Computer Science &amp; Engineering<br />Daffodil International University,
+              Ashulia, Dhaka</p>
             <a href="mailto:aheadcse2@daffodilvarsity.edu.bd">aheadcse2@daffodilvarsity.edu.bd</a>
           </div>
         </div>
@@ -433,8 +618,11 @@
     </div>
   </footer>
 
-  <button class="to-top" id="toTop" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></button>
+  <button class="to-top" id="toTop" aria-label="Back to top"><svg class="icon">
+      <use href="#i-up" />
+    </svg></button>
 
   <script src="script.js"></script>
 </body>
+
 </html>
