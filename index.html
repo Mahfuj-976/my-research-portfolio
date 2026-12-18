@@ -1,462 +1,440 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Md. Mahfujur Rahman — Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Md. Mahfujur Rahman — CSE graduate, researcher and aspiring Lecturer in AI and Machine Learning." />
+  <title>Md. Mahfujur Rahman — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- ── SIDEBAR ── -->
-<aside class="sidebar">
-  <div class="sidebar-top">
-    <div class="avatar-wrap"><img src="./professional pic.png" alt="Md. Mahfujur Rahman"></div>
-    <div class="sidebar-name">Md. Mahfujur Rahman</div>
-    <div class="sidebar-role">CSE Graduate · Researcher</div>
-  </div>
+  <!-- ═══════════ SVG ICON SPRITE ═══════════ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.75 3.75 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></symbol>
+    </defs>
+  </svg>
 
-  <nav>
-    <ul>
-      <li><a href="#about" class="active">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-        About
-      </a></li>
-      <li><a href="#skills">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-        Skills
-      </a></li>
-      <li><a href="#experience">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg>
-        Experience
-      </a></li>
-      <li><a href="#education">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        Education
-      </a></li>
-      <li><a href="#projects">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h18v4H3zM3 10h18v4H3zM3 17h18v4H3z"/></svg>
-        Projects
-      </a></li>
-      <li><a href="#activities">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-        Activities
-      </a></li>
-      <li><a href="#references">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
-        References
-      </a></li>
-      <li><a href="#contact">
-        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        Contact
-      </a></li>
-    </ul>
-  </nav>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
-  <div class="sidebar-footer">
-    <div class="social-links">
-      <a href="https://github.com/Mahfuj-976" target="_blank" title="GitHub">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark">MR</span>
+        <span class="brand-name">Mahfujur Rahman</span>
       </a>
-      <a href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" title="LinkedIn">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-      </a>
-      <a href="mailto:mahfujurrahman976@gmail.com" title="Email">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-      </a>
-    </div>
-  </div>
-</aside>
 
-<!-- ── MAIN ── -->
-<main class="main">
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-  <!-- HERO -->
-  <section class="hero" id="about">
-    <div class="hero-orb"></div>
-    <div class="hero-content">
-      <div class="hero-badge">Available for Opportunities</div>
-      <h1>Md. <span>Mahfujur</span><br/>Rahman</h1>
-      <p class="hero-sub">
-        CSE Graduate · Researcher · Aspiring Lecturer passionate about AI, Machine Learning, and building the next generation of computer scientists.
-      </p>
-      <div class="hero-meta">
-        <div class="hero-meta-item">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Daffodil Smart City, Savar, Dhaka
-        </div>
-        <div class="hero-meta-item">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.1a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
-          +880 1960 455527
-        </div>
-        <div class="hero-meta-item">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          mahfujurrahman976@gmail.com
-        </div>
-      </div>
-      <div class="hero-btns">
-        <a href="mailto:mahfujurrahman976@gmail.com" class="btn btn-primary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          Get In Touch
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        </button>
+        <a href="Mahfujur_Rahman_CV.pdf" download class="btn btn-sm btn-primary nav-cv">
+          <svg class="icon"><use href="#i-download"/></svg> CV
         </a>
-        <a href="https://github.com/Mahfuj-976" target="_blank" class="btn btn-outline">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- ABOUT DETAILS -->
-  <div class="reveal">
-    <div class="about-grid">
-      <div class="info-card">
-        <div class="info-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.1a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
-        </div>
-        <h4>Phone</h4>
-        <p><a href="tel:+8801960455527">+880 1960 455527</a></p>
-      </div>
-      <div class="info-card">
-        <div class="info-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </div>
-        <h4>Email</h4>
-        <p><a href="mailto:mahfujurrahman976@gmail.com">mahfujurrahman976@gmail.com</a></p>
-      </div>
-      <div class="info-card">
-        <div class="info-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
-        <h4>Address</h4>
-        <p>Daffodil Smart City, Savar, Dhaka</p>
-      </div>
-      <div class="info-card">
-        <div class="info-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        </div>
-        <h4>Institution</h4>
-        <p>Daffodil International University</p>
-      </div>
-    </div>
+  <main>
 
-    <div class="bio-block">
-      I am a Computer Science and Engineering graduate from Daffodil International University with a CGPA of <strong style="color:var(--accent)">3.82/4.00</strong>. I hold strong foundations in C, C++, Java, Python, Data Structures, Algorithms, Database Systems, and Machine Learning. I am passionate about teaching, research, and contributing to academic communities. I am actively seeking a Full-Time Lecturer position where I can contribute to undergraduate teaching, curriculum development, and meaningful research initiatives.
-    </div>
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge"><i class="dot"></i> Available for Opportunities</span>
+          <h1>Hi, I'm <span class="grad">Md. Mahfujur Rahman</span></h1>
+          <p class="typed-line"><span id="typedText"></span><span class="cursor">|</span></p>
+          <p class="lead">
+            CSE Graduate · Researcher · Aspiring Lecturer passionate about AI, Machine Learning, and building the next generation of computer scientists.
+          </p>
 
-    <div class="stats-row">
-      <div class="stat-card">
-        <div class="stat-num">3.82</div>
-        <div class="stat-label">CGPA / 4.00</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">5.0</div>
-        <div class="stat-label">HSC GPA</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">2+</div>
-        <div class="stat-label">Research Projects</div>
-      </div>
-    </div>
-  </div>
+          <div class="hero-btns">
+            <a href="#contact" class="btn btn-primary">Get In Touch <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#research" class="btn btn-ghost">View Research</a>
+          </div>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-label">What I can do</div>
-    <h2 class="section-title">Technical <em>Skills</em></h2>
+          <div class="hero-social">
+            <a href="https://github.com/Mahfuj-976" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
+            <a href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
+            <a href="mailto:mahfujurrahman976@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>
+            <span class="loc"><svg class="icon"><use href="#i-pin"/></svg> Mirpur 10, Dhaka</span>
+          </div>
+        </div>
 
-    <div class="skills-grid reveal">
-      <div class="skill-group">
-        <h3>Programming Languages</h3>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Python</span><span class="skill-pct">90%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">C / C++</span><span class="skill-pct">85%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Java</span><span class="skill-pct">80%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">PHP / SQL</span><span class="skill-pct">75%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+        <div class="hero-visual">
+          <div class="photo-frame" id="photoFrame">
+            <img src="./pic.png" alt="Md. Mahfujur Rahman" id="heroImg" />
+            <span class="photo-fallback">MR</span>
+
+          </div>
+          <div class="float-chip chip-1"><svg class="icon"><use href="#i-cap"/></svg><div><b style="color: rgb(81, 96, 105);">3.82</b><small>CGPA / 4.00</small></div></div>
+          <div class="float-chip chip-2"><svg class="icon"><use href="#i-briefcase"/></svg><div><b style="color: rgb(81, 96, 105);">Teaching Asst.</b><small>DIU · 2025</small></div></div>
         </div>
       </div>
+    </section>
 
-      <div class="skill-group">
-        <h3>Web & Frameworks</h3>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">HTML / CSS / JS</span><span class="skill-pct">88%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Dart / Flutter</span><span class="skill-pct">70%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-row"><span class="skill-name">Laravel</span><span class="skill-pct">72%</span></div>
-          <div class="skill-bar"><div class="skill-fill" style="width:72%"></div></div>
+    <!-- ═══════════ STATS STRIP ═══════════ -->
+    <section class="stats">
+      <div class="container stats-grid reveal">
+        <div class="stat"><div class="stat-num" data-count="3.82" data-decimals="2">3.82</div><div class="stat-label">B.Sc. CGPA</div></div>
+        <div class="stat"><div class="stat-num" data-count="5" data-decimals="2">5.00</div><div class="stat-label">HSC GPA</div></div>
+        <div class="stat"><div class="stat-num" data-count="5" data-decimals="2">5.00</div><div class="stat-label">SSC GPA</div></div>
+        <div class="stat"><div class="stat-num" data-count="4" data-decimals="0" data-suffix="+">4+</div><div class="stat-label">Projects</div></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">About me</span>
+          <h2>Career <em>Objective</em></h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a Computer Science and Engineering graduate from Daffodil International University with a CGPA of <strong>3.82 / 4.00</strong>, with a strong foundation in programming, algorithms, machine learning, and data systems.
+            </p>
+            <p>
+              I aspire to pursue an academic career as a Lecturer — contributing to quality undergraduate education, fostering students' technical and analytical abilities, and engaging in research in Artificial Intelligence, Machine Learning, and socially impactful technologies.
+            </p>
+          </div>
+
+          <ul class="detail-card reveal">
+            <li><svg class="icon"><use href="#i-cap"/></svg><div><small>Institution</small><span>Daffodil International University</span></div></li>
+            <li><svg class="icon"><use href="#i-pin"/></svg><div><small>Address</small><span>Mirpur 10, Dhaka</span></div></li>
+            <li><svg class="icon"><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:mahfujurrahman976@gmail.com">mahfujurrahman976@gmail.com</a></div></li>
+            <li><svg class="icon"><use href="#i-phone"/></svg><div><small>Phone</small><a href="tel:+8801960455527">+880 1960 455527</a></div></li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <div class="skill-group">
-        <h3>AI / ML Libraries</h3>
-        <div class="tag-list">
-          <span class="tag">Scikit-learn</span>
-          <span class="tag">PyTorch</span>
-          <span class="tag">NumPy</span>
-          <span class="tag">Pandas</span>
-          <span class="tag">OpenCV</span>
-          <span class="tag">Machine Learning</span>
-          <span class="tag">Deep Learning</span>
+        <!-- ═══════════ EDUCATION ═══════════ -->
+    <section class="section alt" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">My academic journey</span>
+          <h2>Academic <em>Background</em></h2>
+        </header>
+
+        <div class="edu-grid">
+          <article class="edu-card featured reveal">
+            <span class="edu-year">2021 – 2026</span>
+            <h3>B.Sc. in Computer Science and Engineering</h3>
+            <p class="t-org">Daffodil International University, Dhaka</p>
+            <p>Focus on Machine Learning, AI, and Software Engineering. Completed an undergraduate thesis on AI reliance in higher education.</p>
+            <div class="gpa">CGPA <b>3.82</b> / 4.00</div>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">2018 – 2020</span>
+            <h3>HSC — Science</h3>
+            <p class="t-org">Cantonment College Jashore</p>
+            <p>Completed with a perfect GPA in the Science stream, demonstrating excellence in core subjects.</p>
+            <div class="gpa">GPA <b>5.00</b> / 5.00</div>
+          </article>
+
+          <article class="edu-card reveal">
+            <span class="edu-year">2015 – 2017</span>
+            <h3>SSC — Science</h3>
+            <p class="t-org">Sheikh Akizuddin High School</p>
+            <p>Achieved a perfect GPA, building a strong foundation in mathematics and science.</p>
+            <div class="gpa">GPA <b>5.00</b> / 5.00</div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="skill-group">
-        <h3>Tools & Platforms</h3>
-        <div class="tag-list">
-          <span class="tag">Git & GitHub</span>
-          <span class="tag">Linux</span>
-          <span class="tag">Database Design</span>
-          <span class="tag">Data Structures</span>
-          <span class="tag">Algorithms</span>
-          <span class="tag">Software Engineering</span>
+        <!-- ═══════════ RESEARCH ═══════════ -->
+    <section class="section" id="research">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Publications &amp; thesis</span>
+          <h2>Research &amp; <em>Thesis</em></h2>
+        </header>
+
+        <div class="research-grid">
+          <article class="research-card featured reveal">
+            <span class="kicker">Research Paper · SSRN · 2026</span>
+            <h3>Measuring the Invisible: AI-Powered Assessment of Student Mental States in the Age of Generative AI</h3>
+            <p class="muted">Md Abdullah Al Kafi, Raka Moni, Md Mahfujur Rahman — January 01, 2026</p>
+            <a class="research-btn" href="https://ssrn.com/abstract=6400738" target="_blank" rel="noopener">View on SSRN <svg class="icon"></svg></a>
+          </article>
+
+          <article class="research-card reveal">
+            <span class="kicker">Undergraduate Thesis · 2024 – 2025</span>
+            <h3>From AI Assistance to AI Dependence</h3>
+            <p class="subtitle">Exploring Skill Awareness, Cognitive Strain, and Emotional Outcomes of AI Use in Higher Education</p>
+            <ul class="checks">
+              <li><svg class="icon"><use href="#i-check"/></svg>Investigated the cognitive and psychological impacts of AI reliance among university students.</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Examined relationships among AI dependence, skill awareness, cognitive strain, satisfaction, and academic remorse.</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Applied validated psychometric techniques, quantitative methods, statistical analysis, and machine learning models.</li>
+            </ul>
+            <div class="chips">
+              <span class="chip">AI / ML</span><span class="chip">Psychometric Analysis</span><span class="chip">Higher Education</span><span class="chip">Python</span><span class="chip">Data Analysis</span>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="section-label">What I've done</div>
-    <h2 class="section-title">Work <em>Experience</em></h2>
+    <!-- ═══════════ SKILLS ═══════════ -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">What I can do</span>
+          <h2>Technical <em>Skills</em></h2>
+        </header>
 
-    <div class="timeline reveal">
-      <div class="timeline-item">
-        <div class="timeline-date">Feb,2024 – Dec,2025</div>
-        <div class="timeline-card">
-          <div class="timeline-title">Research Assistant (Undergraduate Thesis)</div>
-          <div class="timeline-org">Daffodil International University</div>
-          <div class="timeline-desc">
-            Conducting undergraduate thesis research under the supervision of Abdullah Al Kafi (Lecturer, DIU). Focused on AI-related educational research, exploring cognitive and emotional effects of AI use in higher education.
+        <div class="skills-grid">
+          <article class="card reveal">
+            <h3>Programming Languages</h3>
+            <div class="bar"><div class="bar-row"><span>Python</span><b>90%</b></div><div class="bar-track"><i data-width="90"></i></div></div>
+            <div class="bar"><div class="bar-row"><span>C / C++</span><b>85%</b></div><div class="bar-track"><i data-width="85"></i></div></div>
+            <div class="bar"><div class="bar-row"><span>Java</span><b>80%</b></div><div class="bar-track"><i data-width="80"></i></div></div>
+            <div class="bar"><div class="bar-row"><span>PHP / SQL</span><b>75%</b></div><div class="bar-track"><i data-width="75"></i></div></div>
+          </article>
+
+          <article class="card reveal">
+            <h3>Web &amp; Mobile Development</h3>
+            <div class="bar"><div class="bar-row"><span>HTML / CSS / JS</span><b>88%</b></div><div class="bar-track"><i data-width="88"></i></div></div>
+            <div class="bar"><div class="bar-row"><span>Laravel</span><b>72%</b></div><div class="bar-track"><i data-width="72"></i></div></div>
+            <div class="bar"><div class="bar-row"><span>Dart / Flutter</span><b>70%</b></div><div class="bar-track"><i data-width="70"></i></div></div>
+            <div class="chips mt"><span class="chip">Responsive Web Design</span><span class="chip">PHP</span></div>
+          </article>
+
+          <article class="card reveal">
+            <h3>AI &amp; Data Science</h3>
+            <div class="chips">
+              <span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Data Analysis</span>
+              <span class="chip">Data Preprocessing</span><span class="chip">Random Forest</span><span class="chip">SMOTE</span>
+              <span class="chip">Scikit-learn</span><span class="chip">PyTorch</span><span class="chip">NumPy</span>
+              <span class="chip">Pandas</span><span class="chip">OpenCV</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3>Databases</h3>
+            <div class="chips">
+              <span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">RDBMS</span><span class="chip">Database Design</span>
+            </div>
+            <h3 class="mt-lg">Networking &amp; OS</h3>
+            <div class="chips">
+              <span class="chip">Computer Networks</span><span class="chip">Linux</span><span class="chip">Cisco Packet Tracer</span>
+              <span class="chip">DHCP</span><span class="chip">VLAN</span><span class="chip">Routing</span>
+            </div>
+          </article>
+
+          <article class="card card-wide reveal">
+            <h3>Tools &amp; Core Concepts</h3>
+            <div class="chips">
+              <span class="chip">Git &amp; GitHub</span><span class="chip">Google Colab</span><span class="chip">VS Code</span><span class="chip">XAMPP</span>
+              <span class="chip">Data Structures</span><span class="chip">Algorithms</span><span class="chip">Software Engineering</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCE ═══════════ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">What I've done</span>
+          <h2>Work <em>Experience</em></h2>
+        </header>
+
+        <div class="timeline reveal">
+          <article class="t-item">
+            <div class="t-date">May 2025 – Dec 2025</div>
+            <div class="t-card">
+              <h3>Teaching Assistant</h3>
+              <p class="t-org">Daffodil International University</p>
+              <p>Addressed students' academic queries and assisted in university-level Computer Science classes over a period of 8 months.</p>
+            </div>
+          </article>
+
+          <article class="t-item">
+            <div class="t-date">Feb 2024 – Dec 2025</div>
+            <div class="t-card">
+              <h3>Research Assistant (Undergraduate Thesis)</h3>
+              <p class="t-org">Daffodil International University</p>
+              <p>Conducted undergraduate thesis research under the supervision of Abdullah Al Kafi (Lecturer, DIU). Focused on AI-related educational research, exploring the cognitive and emotional effects of AI use in higher education.</p>
+            </div>
+          </article>
+
+          <article class="t-item">
+            <div class="t-date">2023 – 2025</div>
+            <div class="t-card">
+              <h3>Assistant General Secretary</h3>
+              <p class="t-org">Computer Programming Club (CPC), DIU</p>
+              <p>Led club operations, organized the TakeOff and Unlock programming contests, and ran member recruitment campaigns (Summer 2025), fostering a competitive programming culture among students.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <!-- ═══════════ PROJECTS ═══════════ -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">What I've built</span>
+          <h2>Academic <em>Projects</em></h2>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project reveal">
+            <span class="kicker">Mobile App</span>
+            <h3>SmartLearn — Your Smart Academic Companion</h3>
+            <p>Designed and built a mobile application using Dart and Flutter to support students in their academic journey.</p>
+            <div class="chips"><span class="chip">Dart</span><span class="chip">Flutter</span><span class="chip">Git</span></div>
+            <a class="research-btn" href="https://github.com/Mahfuj-976/SmartLearn" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+
+          <article class="project reveal">
+            <span class="kicker">Machine Learning</span>
+            <h3>Road Traffic Accident Severity Prediction</h3>
+            <p>Developed a machine learning model to predict accident severity using data preprocessing, SMOTE for class balancing, and a Random Forest classifier.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Random Forest</span><span class="chip">SMOTE</span><span class="chip">Google Colab</span></div>
+          </article>
+
+          <article class="project reveal">
+            <span class="kicker">Networking</span>
+            <h3>Campus Network Design &amp; Implementation</h3>
+            <p>Designed and simulated a campus network connecting multiple departments using routers, switches, and wireless access points.</p>
+            <div class="chips"><span class="chip">Cisco Packet Tracer</span><span class="chip">DHCP</span><span class="chip">VLAN</span><span class="chip">Routing</span></div>
+          </article>
+
+          <article class="project reveal">
+            <span class="kicker">Web</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>Developed a responsive personal portfolio to showcase academic background, skills, research, and projects — the site you are viewing now.</p>
+            <div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span></div>
+            <a class="research-btn" href="https://github.com/Mahfuj-976/my-research-portfolio" target="_blank" rel="noopener noreferrer">View Portfolio <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ TEACHING ═══════════ -->
+    <section class="section" id="teaching">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Expertise</span>
+          <h2>Teaching <em>Interests</em></h2>
+        </header>
+
+        <div class="teach-grid reveal">
+          <div class="teach"><span>01</span>Structured Programming <small>C, Python</small></div>
+          <div class="teach"><span>02</span>Object-Oriented Programming <small>C++, Java</small></div>
+          <div class="teach"><span>03</span>Data Structures &amp; Algorithms</div>
+          <div class="teach"><span>04</span>Database Management Systems</div>
+          <div class="teach"><span>05</span>Artificial Intelligence &amp; ML</div>
+          <div class="teach"><span>06</span>Software Engineering</div>
+          <div class="teach"><span>07</span>Web Technologies</div>
+          <div class="teach"><span>08</span>Computer Organization &amp; Architecture</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ACTIVITIES ═══════════ -->
+    <section class="section alt" id="activities">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">Beyond academics</span>
+          <h2>Extracurricular <em>Activities</em></h2>
+        </header>
+
+        <ul class="act-grid reveal">
+          <li><b>Assistant General Secretary</b><span>Computer Programming Club (CPC), DIU</span><em>2023 – 2025</em></li>
+          <li><b>General Member</b><span>DIU Computer Programming Club (CPC)</span></li>
+          <li><b>General Member</b><span>Data Science Club, DIU</span><em>2023 – 2025</em></li>
+          <li><b>Organizer</b><span>TakeOff &amp; Unlock Programming Contests</span></li>
+          <li><b>Member Recruitment Lead</b><span>CPC — Summer 2025</span></li>
+          <li><b>Brand Executive</b><span>52 Publication</span><em>Jan 2020 – Oct 2022</em></li>
+          <li><b>Air Wing Cadet</b><span>3rd Squadron, BNCC</span><em>Jun 2017 – Dec 2017</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT + REFERENCE ═══════════ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section-head reveal center">
+          <span class="eyebrow">Let's connect</span>
+          <h2>Get In <em>Touch</em></h2>
+          <p class="muted">Open to Lecturer positions and academic collaborations in AI and Machine Learning.</p>
+        </header>
+
+        <div class="contact-grid reveal">
+          <a class="c-card" href="mailto:mahfujurrahman976@gmail.com"><svg class="icon"><use href="#i-mail"/></svg><div><small>Email</small><span>mahfujurrahman976@gmail.com</span></div></a>
+          <a class="c-card" href="tel:+8801960455527"><svg class="icon"><use href="#i-phone"/></svg><div><small>Phone</small><span>+880 1960 455527</span></div></a>
+          <a class="c-card" href="https://github.com/Mahfuj-976" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg><div><small>GitHub</small><span>github.com/Mahfuj-976</span></div></a>
+          <a class="c-card" href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg><div><small>LinkedIn</small><span>md-mahfujur-rahman</span></div></a>
+        </div>
+
+        <div class="ref reveal">
+          <div class="ref-avatar">SA</div>
+          <div>
+            <span class="kicker">Academic Reference</span>
+            <h3>Dr. S. M. Aminul Haque</h3>
+            <p>Associate Head, Department of Computer Science &amp; Engineering<br />Daffodil International University, Ashulia, Dhaka</p>
+            <a href="mailto:aheadcse2@daffodilvarsity.edu.bd">aheadcse2@daffodilvarsity.edu.bd</a>
           </div>
         </div>
       </div>
+    </section>
+  </main>
 
-      <div class="timeline-item">
-        <div class="timeline-date">2023 – 2025</div>
-        <div class="timeline-card">
-          <div class="timeline-title">Assistant General Secretary</div>
-          <div class="timeline-org">Computer Programming Club (CPC), DIU</div>
-          <div class="timeline-desc">
-            Leading club operations, coordinating programming contests (TakeOff, Unlock), organizing member recruitment drives, and fostering a competitive programming culture among students.
-          </div>
-        </div>
-      </div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Md. Mahfujur Rahman. All rights reserved.</span>
+      <span class="muted">Mirpur 10, Dhaka, Bangladesh</span>
     </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="section-label">My academic journey</div>
-    <h2 class="section-title">Academic <em>Background</em></h2>
-
-    <div class="timeline reveal">
-      <div class="timeline-item">
-        <div class="timeline-date">2021 – 2025</div>
-        <div class="timeline-card">
-          <div class="timeline-title">B.Sc. in Computer Science and Engineering</div>
-          <div class="timeline-org">Daffodil International University, Dhaka</div>
-          <div class="timeline-desc">
-            CGPA: <strong style="color:var(--accent)">3.82 / 4.00</strong> — Specialization in Machine Learning, AI, and Software Engineering. Completed undergraduate thesis on AI reliance in higher education.
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">2018 – 2020</div>
-        <div class="timeline-card">
-          <div class="timeline-title">Higher Secondary Certificate (HSC) — Science</div>
-          <div class="timeline-org">GPA: 5.00 / 5.00</div>
-          <div class="timeline-desc">Completed HSC with a perfect GPA in the Science stream, demonstrating excellence in core subjects.</div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">2015 – 2017</div>
-        <div class="timeline-card">
-          <div class="timeline-title">Secondary School Certificate (SSC) — Science</div>
-          <div class="timeline-org">GPA: 5.00 / 5.00</div>
-          <div class="timeline-desc">Achieved a perfect GPA in SSC, building a strong foundation in mathematics and science.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-label">My research work</div>
-    <h2 class="section-title">Academic <em>Projects</em></h2>
-
-    <div class="reveal">
-      <div class="project-card">
-        <h3>From AI Assistance to AI Dependence</h3>
-        <p>
-          Exploring Skill Awareness, Cognitive Strain, and Emotional Outcomes of AI Use in Higher Education. This research evaluated the relationships among AI reliance, skill awareness, cognitive strain, satisfaction, and academic remorse using validated psychometric techniques and machine learning models.
-        </p>
-        <div class="tag-list">
-          <span class="tag">AI / ML</span>
-          <span class="tag">Psychometric Analysis</span>
-          <span class="tag">Higher Education</span>
-          <span class="tag">Python</span>
-          <span class="tag">Data Analysis</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AREAS OF TEACHING INTEREST -->
-  <section>
-    <div class="section-label">Expertise</div>
-    <h2 class="section-title">Teaching <em>Interests</em></h2>
-    <div class="reveal">
-      <div class="tag-list">
-        <span class="tag">Structured Programming (C, Python)</span>
-        <span class="tag">Object-Oriented Programming (C++, Java)</span>
-        <span class="tag">Data Structures & Algorithms</span>
-        <span class="tag">Database Management Systems</span>
-        <span class="tag">Software Engineering</span>
-        <span class="tag">Artificial Intelligence</span>
-        <span class="tag">Machine Learning</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXTRACURRICULAR -->
-  <section id="activities">
-    <div class="section-label">Beyond academics</div>
-    <h2 class="section-title">Extracurricular <em>Activities</em></h2>
-
-    <ul class="activity-list reveal">
-      <li>Assistant General Secretary — Computer Programming Club (CPC), DIU</li>
-      <li>General Member — DIU Computer Programming Club (CPC)</li>
-      <li>Volunteered in TakeOff Programming Contest</li>
-      <li>Volunteered in Unlock Programming Contest</li>
-      <li>Volunteered in Member Recruitment – Summer 2025</li>
-      <li>General Member — Data Science Club, DIU</li>
-      <li>Brand Executive — 52 Publication (Jan 2020 – Oct 2022)</li>
-      <li>Cadet — Air Wings, 3rd Squadron, Govt. MM College, BNCC (Jun 2017 – Dec 2017)</li>
-    </ul>
-  </section>
-
-  <!-- REFERENCES -->
-  <section id="references">
-    <div class="section-label">Endorsements</div>
-    <h2 class="section-title">Academic <em>References</em></h2>
-
-    <div class="reveal">
-      <div class="ref-card">
-        <div class="ref-avatar">SA</div>
-        <div>
-          <div class="ref-name">Dr. S. M. Aminul Haque</div>
-          <div class="ref-title">Associate Head, Department of Computer Science & Engineering<br/>Daffodil International University, Ashulia, Dhaka</div>
-          <div class="ref-email">Email: <a href="mailto:aheadcse2@daffodilvarsity.edu.bd">aheadcse2@daffodilvarsity.edu.bd</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="section-label">Let's connect</div>
-    <h2 class="section-title">Get In <em>Touch</em></h2>
-
-    <div class="contact-grid reveal">
-      <a href="mailto:mahfujurrahman976@gmail.com" class="contact-item">
-        <div class="contact-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        </div>
-        <div>
-          <div class="contact-label">Email</div>
-          <div class="contact-value">mahfujurrahman976@gmail.com</div>
-        </div>
-      </a>
-
-      <a href="tel:+8801960455527" class="contact-item">
-        <div class="contact-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 8.1a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
-        </div>
-        <div>
-          <div class="contact-label">Phone</div>
-          <div class="contact-value">+880 1960 455527</div>
-        </div>
-      </a>
-
-      <a href="https://github.com/Mahfuj-976" target="_blank" class="contact-item">
-        <div class="contact-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-        </div>
-        <div>
-          <div class="contact-label">GitHub</div>
-          <div class="contact-value">github.com/Mahfuj-976</div>
-        </div>
-      </a>
-
-      <a href="https://www.linkedin.com/in/md-mahfujur-rahman-5a1921377/" target="_blank" class="contact-item">
-        <div class="contact-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-        </div>
-        <div>
-          <div class="contact-label">LinkedIn</div>
-          <div class="contact-value">md-mahfujur-rahman</div>
-        </div>
-      </a>
-
-      <a href="#" class="contact-item" style="grid-column: span 2;">
-        <div class="contact-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
-        <div>
-          <div class="contact-label">Address</div>
-          <div class="contact-value">Daffodil Smart City, Savar, Dhaka-1206, Bangladesh</div>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    © 2026 <span>Md. Mahfujur Rahman</span> — All rights reserved.
   </footer>
 
-</main>
+  <button class="to-top" id="toTop" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></button>
 
-<script>
-  // Scroll reveal
-  const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-  }, { threshold: 0.1 });
-  reveals.forEach(r => observer.observe(r));
-
-  // Active nav
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('nav a');
-
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(s => {
-      if (window.scrollY >= s.offsetTop - 200) current = s.id;
-    });
-    navLinks.forEach(a => {
-      a.classList.remove('active');
-      if (a.getAttribute('href') === '#' + current) a.classList.add('active');
-    });
-  });
-</script>
-
+  <script src="script.js"></script>
 </body>
 </html>
